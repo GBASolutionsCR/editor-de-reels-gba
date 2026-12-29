@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "estado": "pendiente_de_configurar",
+  "marca": "", "audiencia": "", "objetivos": [], "tono": "", "idioma": "es", "tratamiento": "vos",
+  "redes": [], "referencias": [{"url":"","gusta":"","evitar":"","observacion":"","estado":"pendiente"}],
+  "visual": {"fondo":"#182332","acento":"#55CFB5","acentoClaro":"#A9F2E2","texto":"#FFFFFF","fuenteTitular":"Bebas Neue","fuenteSubtitulo":"Montserrat","logo":"","subtitulosY":1250,"ritmo":"equilibrado","densidad":"media","zoomPuntual":true},
+  "imagen": {"lookPreferido":"clean-crisp","lookAprobado":false,"suavizadoFacial":"leve_localizado","autorizacionRostro":"pendiente"},
+  "formatos": [], "audio": {"musica":"por_definir","genero":"","intensidad":"baja","sfx":"discretos"},
+  "cta": "", "publicacion": "solo_con_aprobacion_explicita", "aprobaciones": []
+}

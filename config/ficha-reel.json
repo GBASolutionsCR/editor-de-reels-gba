@@ -1,0 +1,67 @@
+{
+  "id": "mi-reel-001",
+  "aprobado_diseno": false,
+  "modo_prueba": true,
+  "fuente": "fuentes/original.mp4",
+  "look": "clean-crisp",
+  "marca": {
+    "fondo": "#182332",
+    "acento": "#55CFB5",
+    "acentoClaro": "#A9F2E2",
+    "texto": "#FFFFFF",
+    "fuenteTitular": "Bebas Neue",
+    "fuenteSubtitulo": "Montserrat",
+    "subtitulosY": 1250
+  },
+  "planos": [
+    {
+      "inicio": 0,
+      "fin": 6,
+      "zoom": 1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "protagonista": true,
+      "rostro": [],
+      "sin_retoque_autorizado": false
+    }
+  ],
+  "palabras": [
+    {
+      "t": "Ejemplo",
+      "s": 0.1,
+      "e": 0.6
+    },
+    {
+      "t": "de",
+      "s": 0.65,
+      "e": 0.78
+    },
+    {
+      "t": "subtítulos",
+      "s": 0.8,
+      "e": 1.3
+    }
+  ],
+  "claves": [
+    "ejemplo"
+  ],
+  "titulos": [
+    {
+      "inicio": 0,
+      "fin": 2,
+      "texto": "TU GANCHO",
+      "clave": true,
+      "y": 320,
+      "ocultaSub": false
+    }
+  ],
+  "tarjetas": [],
+  "comparativos": [],
+  "clientes": [],
+  "cta": [],
+  "musica": null,
+  "efectos": [],
+  "portada_seg": 1,
+  "descripcion": "Borrador: sustituir por el contenido real y una CTA.",
+  "backend": "remotion"
+}

@@ -1,0 +1,8 @@
+
+# Carpetas de trabajo (nunca incluir originales en una distribución)
+fuentes/
+out/
+reels/node_modules/
+reels/public/job/
+.venv/
+__pycache__/
