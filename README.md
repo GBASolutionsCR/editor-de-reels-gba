@@ -7,7 +7,7 @@ Un método de edición de reels con IA que se adapta a tu identidad visual. Incl
 ## Empezá aquí
 
 ### 1. Descargá el paquete
-**[Descargar Editor de Reels GBA v1.0 (ZIP)](descargas/Editor-de-Reels-GBA.zip?raw=true)**
+**[Descargar Editor de Reels GBA v1.0 (ZIP)](https://github.com/GBASolutionsCR/editor-de-reels-gba/raw/refs/heads/main/descargas/Editor-de-Reels-GBA.zip)**
 
 Descomprimilo en una carpeta propia. Abrí [la guía de instalación](EMPEZAR-AQUI.md) y seguí los pasos.
 
