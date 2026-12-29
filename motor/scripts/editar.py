@@ -203,9 +203,14 @@ def main():
         render(props,REELS/"public",raw)
         notes.append("Modo básico sin animaciones avanzadas; revisar tipografía y composición contra el perfil.")
     elif backend=="remotion":
-        cli=REELS/"node_modules/.bin/remotion"
-        if not cli.exists():raise ValueError("Instalar dependencias Remotion con npm ci.")
-        subprocess.run([str(cli),"render","src/index.tsx","EditorReelsGBA",str(raw),"--props",str(pf),"--image-format=jpeg","--jpeg-quality=100","--color-space=bt709","--crf=14","--concurrency=2","--muted","--timeout=180000","--bundle-cache=false"],cwd=REELS,check=True)
+        pkg=REELS/"node_modules/@remotion/cli/package.json"
+        if not pkg.exists():raise ValueError("Instalar dependencias Remotion con npm ci.")
+        cli_info=json.loads(pkg.read_text(encoding="utf-8"))["bin"]
+        cli=pkg.parent/(cli_info["remotion"] if isinstance(cli_info,dict) else cli_info)
+        if not cli.is_file():raise ValueError("CLI Remotion incompleto; revisar npm ci.")
+        node=shutil.which("node")
+        if not node:raise ValueError("Node.js no está disponible.")
+        subprocess.run([node,str(cli),"render","src/index.tsx","EditorReelsGBA",str(raw),"--props",str(pf),"--image-format=jpeg","--jpeg-quality=100","--color-space=bt709","--crf=14","--concurrency=2","--muted","--timeout=180000","--bundle-cache=false"],cwd=REELS,check=True)
     else:raise ValueError("Backend desconocido")
     master=job/(f["id"]+"-master.mp4")
     ff("-v","error","-i",raw,"-i",audiofile,"-map","0:v:0","-map","1:a:0","-t",total,"-r",30,"-c:v","libx264","-crf","18","-preset","fast","-pix_fmt","yuv420p",*color_tags(),"-c:a","aac","-b:a","192k","-movflags","+faststart",master)

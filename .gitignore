@@ -1,20 +1,11 @@
-# No compartir contenido de edición privado
-.env
-.env.*
-!.env.example
-*.pem
-*.key
 .DS_Store
-__pycache__/
-*.pyc
-.venv/
-node_modules/
+**/__pycache__/
+**/.venv/
+**/node_modules/
 motor/fuentes/
 motor/out/
 motor/reels/public/job/
-*.mp4
-*.mov
-*.m4v
-*.wav
-*.mp3
-*.aac
+motor/perfiles/
+motor/.gba/
+.env
+.env.*

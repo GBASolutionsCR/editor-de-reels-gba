@@ -1,23 +1,18 @@
 # Guía del motor local GBA
 Este motor portable proporciona composición y edición parametrizadas. No replica la biblioteca privada del creador, ni incluye grabaciones, fuentes descargadas, música, SFX, LUT personales, binarios, paquetes de terceros o credenciales. Es una implementación nueva basada en la metodología, incluye los tres formatos como overlays adaptables y carrusel individual; no equivale exactamente a toda la antigua composición Remotion. El usuario puede autorizar herramientas adicionales para segmentación de personas, HDR u otros efectos complejos.
 
-## Preparación
-Usar ChatGPT/Codex en un entorno con acceso a la carpeta local y terminal. Pedir al agente «Configurá y ejecutá la prueba de arranque del Motor GBA. No modifiques otros proyectos». Necesita Python 3.12 recomendado, Node y npm compatibles, FFmpeg/ffprobe con H.264, y conexión/permiso para instalar dependencias (o dependencias ya instaladas). Revisar licencia de Remotion y derechos de fuentes para su entidad.
-
-Desde `motor/`:
+## Preparación asistida (v1.1)
+Primero seguir INICIAR.md. El asistente de ChatGPT o Claude con terminal autorizada debe verificar e instalar solo los faltantes, con permiso explícito. Desde la raíz del paquete, con Python compatible (en Windows usar python o py -3.12):
 ```sh
-python3 -m venv .venv
-# macOS/Linux:
-source .venv/bin/activate
-# Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-cd reels
-npm ci
-cd ..
-python scripts/editar.py check
+python3 motor/scripts/setup_gba.py check --profile full
+# Solo después de que el usuario autorice:
+python3 motor/scripts/setup_gba.py install --profile full --approve-install
+# Añadir --with-transcription si autorizó las dependencias de transcripción.
+python3 motor/scripts/setup_gba.py smoke --profile basic
+python3 motor/scripts/setup_gba.py smoke --profile full
 ```
-No instalar software a ciegas: si faltan requisitos, consultar al usuario. El navegador web normal de ChatGPT no garantiza terminal ni software de render. Los paquetes están versionados en package-lock.json, los perfiles Python pueden variar por plataforma.
-
+El perfil basic omite Node/npm/Remotion. El script instala localmente, no modifica el sistema; el asistente gestiona herramientas base aprobadas usando métodos oficiales del OS. El modelo medium y Chromium pueden requerir descargas autorizadas; sin render real no declarar avanzado verificado. Las pruebas no sustituyen edición y revisión real. Usar motor/.venv/bin/python en macOS/Linux o motor/.venv/Scripts/python.exe en Windows para los comandos de trabajo (o activar el entorno según el sistema).
+ 
 ## Trabajo
 1. Crear `motor/fuentes/`, copiar archivos **autorizados** allí, sin mover originales. No incluir esas fuentes al redistribuir el paquete.
 2. Comprobar el video con `python scripts/editar.py probe fuentes/original.mp4`; detectar orientación/HDR. Para HDR, convertir físicamente a SDR (no solamente etiquetar) mediante método probado y aprobado; el motor rechaza HLG/PQ/BT.2020. No aplica estilos a clientes.

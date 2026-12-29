@@ -1,39 +1,16 @@
 # Editor de Reels GBA
 
-**Versión 1.0 · Recurso práctico de GBA Solutions**
+**Tu editor de reels personalizado, guiado por IA.** Un paquete público de GBA Solutions para usar con ChatGPT o Claude, con diagnóstico de herramientas, instalación asistida, personalización y prueba de edición.
 
-Un método de edición de reels con IA que se adapta a tu identidad visual. Incluye guía de configuración inicial, metodología, presets de color, ficha de marca, plantillas y motor local de edición.
+## Empezá pegando este único mensaje en ChatGPT o Claude
 
-## Empezá aquí
+> Configurá mi Editor de Reels GBA desde https://github.com/GBASolutionsCR/editor-de-reels-gba. Leé INICIAR.md y ejecutá el flujo completo: revisá mi entorno y las herramientas, mostrame la lista de requisitos y faltantes, instalá por mí lo necesario cuando te autorice, verificá el motor con una prueba real y guiame paso a paso para definir mi estilo de reels con enlaces de referencia. Si no tenés terminal o permiso, explicame cómo habilitarlo y retomá sin inventar resultados. No publiques ni modifiques otros proyectos.
 
-### 1. Descargá el paquete
-**[Descargar Editor de Reels GBA v1.0 (ZIP)](https://github.com/GBASolutionsCR/editor-de-reels-gba/raw/refs/heads/main/descargas/Editor-de-Reels-GBA.zip)**
+En una sesión con terminal y acceso a archivos locales (por ejemplo, ChatGPT con entorno de ejecución local/Codex o Claude Code), el asistente puede preparar el motor. Un chat web sin acceso local puede guiarte y crear el perfil, pero no instalar programas en tu equipo. Las instalaciones y descargas están sujetas a autorización y disponibilidad.
 
-Descomprimilo en una carpeta propia. Abrí [la guía de instalación](EMPEZAR-AQUI.md) y seguí los pasos.
+- [Protocolo de inicio](INICIAR.md) y listado de herramientas.
+- [Descargar el paquete ZIP v1.1](https://github.com/GBASolutionsCR/editor-de-reels-gba/raw/refs/heads/main/descargas/Editor-de-Reels-GBA.zip) (si el asistente no puede leer GitHub, adjuntá el ZIP).
+- [Configuración de estilo](guia/CONFIGURACION-INICIAL.md) y [flujo de edición](guia/FLUJO-GBA.md).
+- [Motor y diagnóstico](guia/MOTOR-LOCAL.md) y [validación](guia/VALIDACION-DEL-PAQUETE.md).
 
-### 2. Configurá tu editor
-Creá un proyecto de ChatGPT llamado **Editor de Reels GBA**, pegá las [instrucciones del proyecto](INSTRUCCIONES-PROYECTO.txt), adjuntá las guías indicadas y escribí:
-
-> Configurá mi Editor de Reels GBA desde cero. Guiame paso a paso y pedime mis reels de referencia.
-
-Prepará de dos a cinco enlaces reales como referencia de ritmo, subtítulos, color y gráficos. El editor te ayudará a construir tu perfil de marca.
-
-### 3. Editá tu primer reel
-Adjuntá tu crudo y solicitá una propuesta previa. Para generar los archivos MP4 con el motor incluido, seguí la [guía del motor local](guia/MOTOR-LOCAL.md). La composición avanzada requiere un entorno con dependencias y navegador compatibles; en cuentas sin acceso a ejecución local, el editor puede preparar guion, storyboard y plan de edición, pero no prometer un MP4 renderizado.
-
-## Material del editor
-
-- [Configuración inicial](guia/CONFIGURACION-INICIAL.md)
-- [Flujo de edición y control de calidad](guia/FLUJO-GBA.md)
-- [Estilos y formatos visuales](guia/ESTILOS-Y-FORMATOS.md)
-- [Perfil de marca editable](config/perfil-marca.json)
-- [Ficha de un reel](config/ficha-reel.json)
-- [Skill opcional para cuentas compatibles](instalacion-opcional/LEEME.md)
-- [Motor local: requisitos y ejecución](guia/MOTOR-LOCAL.md)
-- [Estado de las pruebas y limitaciones](guia/VALIDACION-DEL-PAQUETE.md)
-
-## Importante
-
-La edición básica fue probada con material sintético. La edición avanzada, el retoque en rostros reales y la configuración en cada cuenta deberán calibrarse con una muestra corta. No descargues ni reutilices material protegido de terceros; usá tus propias grabaciones o material autorizado. No subas al repositorio fuentes privadas, credenciales o perfiles personales. No publiques un video sin revisar y aprobar su resultado.
-
-El paquete se proporciona como recurso de aprendizaje y uso bajo los términos que defina su titular. La composición utiliza dependencias con sus propias licencias; verificá sus condiciones antes de un uso comercial.
+El paquete no incluye material privado ni exige una suscripción a un editor de video específico. Algunas herramientas, modelos, fuentes, servicios o usos de Remotion tienen condiciones/licencias propias; comprobá antes de utilizar. El modo avanzado necesita render verificado; el básico tiene menos efectos.

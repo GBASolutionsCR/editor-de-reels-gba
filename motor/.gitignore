@@ -6,3 +6,5 @@ reels/node_modules/
 reels/public/job/
 .venv/
 __pycache__/
+perfiles/
+.gba/
